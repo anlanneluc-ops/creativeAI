@@ -1,0 +1,8 @@
+{
+  "name": "CreativeFlow AI",
+  "description": "An AI-powered ad factory that extracts brand Visual DNA and atomizes creative strategies into cohesive video ad sequences.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
